@@ -56,3 +56,7 @@ I'm interested in working with ambitious people, early-stage startups, and teams
 If you're working on an interesting problem, I'd love to hear about it.
 
 [**Get in touch ↗**](mailto:atanu.saha2004@gmail.com)
+
+---
+
+<sub>Always building. Always learning. Always curious.</sub>
